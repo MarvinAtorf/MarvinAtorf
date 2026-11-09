@@ -48,7 +48,7 @@ A standalone RAG chatbot that analyzes uploaded CVs, with hierarchical chunking,
 RAG-enabled sales assistant for a Shopware 6 shop, combining product knowledge retrieval with RFM/UMAP/HDBSCAN customer segmentation for personalized recommendations.
 `FastAPI` `Claude Haiku/Sonnet` `ChromaDB` `Streamlit`
 
-### [Lawn Health Analyzer](.)
+### [Lawn Health Analyzer](https://github.com/MarvinAtorf/lawn-health-analyzer)
 Analyzes drone footage to assess lawn health using a U-Net CNN for grass segmentation combined with HSV color analysis and local weather data.
 `PyTorch` `OpenCV` `Streamlit` `ReportLab`
 
