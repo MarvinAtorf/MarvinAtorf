@@ -1,8 +1,9 @@
 # Hi, I'm Marvin 👋
 
-I'm transitioning from **Shopware 6 web development** (PHP/JavaScript) into **Data Science & AI**, currently studying at WBS Coding School's Data Science & AI Bootcamp (Nov 2025 – Nov 2026). My focus is on **LLMs, Generative AI, and RAG systems**, with a secondary interest in computer vision.
+I'm transitioning from **Shopware 6 web development** (PHP/JavaScript) into **Data Science & AI**, and recently graduated from WBS Coding School's Data Science & AI Bootcamp (Nov 2025 – Nov 2026). My focus is on **LLMs, Generative AI, and RAG systems**, with a secondary interest in computer vision.
 
-- 🎓 Currently building **RoadVision AI** — my WBS graduation project, a traffic-sign analysis system combining computer vision (YOLO) with an LLM-powered reporting chatbot
+- 🤖 Currently building the **Shopware Datasheet Agent** — an AI agent that extracts product attributes from manufacturer datasheets and writes them into Shopware 6
+- 🎓 Completed **RoadVision AI** — my WBS graduation project, a traffic-sign analysis system combining computer vision (YOLO) with an LLM-powered reporting chatbot
 - 🔍 Actively looking for an internship in the Paderborn / OWL region, ideally with strong data science mentoring
 - 🛠️ Background in Shopware 6 plugin & theme development, now applying that engineering experience to AI-powered applications
 - 📫 Reach me here on GitHub — happy to connect
@@ -36,6 +37,10 @@ Pandas · NumPy · SQLAlchemy · Matplotlib · Seaborn · Tableau · BigQuery ·
 
 ## 🚀 Featured Projects
 
+### [Shopware Datasheet Agent](.) — 🚧 In Development
+AI agent that reads manufacturer datasheets, extracts relevant product attributes and writes them as structured custom fields into Shopware 6. Works across all product categories. Upload and human-in-the-loop review happen directly in the Shopware Administration, with no separate UI. Includes a comparison of hosted LLMs by latency, extraction quality and real token cost per datasheet.
+`Shopware 6` `PHP` `LLM Data Extraction` `AI Agents` `Custom Fields`
+
 ### [roadvision_copilot](https://github.com/MarvinAtorf/roadvision_copilot) — WBS Graduation Project
 Traffic-sign analysis system combining a computer-vision pipeline (YOLO, 43 GTSDB classes) with an LLM chatbot backend for German road-sign (StVO) lookups and report generation.
 `FastAPI` `Streamlit` `Docker Compose` `LlamaIndex` `ChromaDB` `Claude Haiku/Sonnet`
@@ -65,6 +70,7 @@ Predicts World Cup 2026 match outcomes using an XGBoost classifier and a Poisson
 
 ## 🎓 Certifications
 
+- WBS Coding School — *Data Science & AI* Graduation Certificate (Nov 2026)
 - IBM — *Generative AI-Powered Applications with Python* (Oct 2025)
 - Scikit-learn Associate Practitioner
 
