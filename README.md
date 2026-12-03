@@ -37,9 +37,9 @@ Pandas · NumPy · SQLAlchemy · Matplotlib · Seaborn · Tableau · BigQuery ·
 
 ## 🚀 Featured Projects
 
-### [Shopware Datasheet Agent](.) — 🚧 In Development
-AI agent that reads manufacturer datasheets, extracts relevant product attributes and writes them as structured custom fields into Shopware 6. Works across all product categories. Upload and human-in-the-loop review happen directly in the Shopware Administration, with no separate UI. Includes a comparison of hosted LLMs by latency, extraction quality and real token cost per datasheet.
-`Shopware 6` `PHP` `LLM Data Extraction` `AI Agents` `Custom Fields`
+### [Shopware Datasheet Agent](https://github.com/MarvinAtorf/shopware-datasheet-agent)
+AI agent that reads supplier datasheets (PDF), extracts the technical product data and writes it as custom fields into Shopware 6. Every value comes with a quote from the PDF as evidence, and a human accepts, rejects or edits each field directly in the Shopware Administration (Shopware App, admin modal) before anything is written. Categories are defined as schema files, so a new category needs no new code. Model choice is backed by an eval pipeline with a reviewed gold set: Claude Haiku 5.5 matched Sonnet 5.5 on field accuracy at about 1/18 of the cost, compared against three EU-hosted open-weight models on accuracy, latency and real cost per datasheet.
+`Python` `FastAPI` `HTMX` `Shopware App System` `LLM Data Extraction` `Evals` `Docker`
 
 ### [roadvision_copilot](https://github.com/MarvinAtorf/roadvision_copilot) — WBS Graduation Project
 Traffic-sign analysis system combining a computer-vision pipeline (YOLO, 43 GTSDB classes) with an LLM chatbot backend for German road-sign (StVO) lookups and report generation.
