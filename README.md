@@ -43,4 +43,33 @@ AI agent that reads supplier datasheets (PDF), extracts the technical product da
 
 ### [roadvision_copilot](https://github.com/MarvinAtorf/roadvision_copilot) — WBS Graduation Project
 Traffic-sign analysis system combining a computer-vision pipeline (YOLO, 43 GTSDB classes) with an LLM chatbot backend for German road-sign (StVO) lookups and report generation.
-`FastAPI` `Streamlit` `Docker Compose` `LlamaIndex
+`FastAPI` `Streamlit` `Docker Compose` `LlamaIndex` `ChromaDB` `Claude Haiku/Sonnet`
+
+### [Lawn Health Analyzer](https://github.com/MarvinAtorf/lawn-health-analyzer)
+Analyzes drone footage to assess lawn health using a U-Net CNN for grass segmentation combined with HSV color analysis and local weather data.
+`PyTorch` `OpenCV` `Streamlit` `ReportLab`
+
+### [Sentiment Analysis](https://github.com/MarvinAtorf/sentiment-analysis)
+End-to-end text classification project (TF-IDF + logistic regression) focused on a clean, reproducible workflow: command-line training and prediction, a pytest suite, a GitHub Actions CI pipeline with Ruff linting, and a Docker image for inference.
+`scikit-learn` `pytest` `GitHub Actions` `Ruff` `Docker`
+
+### [WM 2026 Tournament Simulator](https://github.com/MarvinAtorf/wm2026-tournament-simulator)
+Simulates the full World Cup 2026 knockout bracket using a Dixon-Coles model and Monte Carlo simulation, including an "AI vs. betting market" ROI comparison.
+`Streamlit` `Monte Carlo` `Odds API`
+
+### [WM 2026 Match Predictor](https://github.com/MarvinAtorf/wm2026-predictor)
+Predicts World Cup 2026 match outcomes using an XGBoost classifier and a Poisson regression + Monte Carlo model, with SHAP explainability.
+`XGBoost` `SHAP` `Streamlit`
+
+
+---
+
+## 🎓 Certifications
+
+- WBS Coding School — *Data Science & AI* Graduation Certificate (Nov 2026)
+- IBM — *Generative AI-Powered Applications with Python* (Oct 2025)
+- Scikit-learn Associate Practitioner
+
+---
+
+<sub>Some project repos are private — ask me for a walkthrough!</sub>
